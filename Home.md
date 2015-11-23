@@ -1,20 +1,13 @@
 # Welcome to the cobalto-php wiki!
 
-## Instalação do ambiente de desenvolvimento
+## Instalação do ambiente de desenvolvimento em distribuições compatíveis com Debian
 
 ### Servidor Web:
 
-sudo apt-get install apache2 php5 libapache2-mod-php5 #instala aplicativos
+$ sudo apt-get install php5
 
-sudo a2enmod rewrite expires headers php5 userdir #habilita módulos
 
-sudo nano /etc/apache2/mods-enabled/php5.conf #mudar “p3” para “p” no começo
-
-sudo nano /etc/apache2/mods-enabled/php5.conf #comentar de “<IfModule mod_userdir.c>” a “</IfModule>”
-
-sudo nano /etc/apache2/sites-enabled/000-default #configurar “AllowOverride All” para /var/www
-
-sudo service apache2 restart #reinicia o serviço web após configurações
+$ php -S localhost:8080
 
 ### Banco de dados:
 
