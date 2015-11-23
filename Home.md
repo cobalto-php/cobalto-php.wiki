@@ -4,17 +4,11 @@
 
 ### Servidor Web:
 
-$ sudo apt-get install php5
+$ sudo apt-get install php5 php5-pgsql pgadmin3
 
 
 $ php -S localhost:8080
 
 ### Banco de dados:
 
-#instala aplicativos:
-
-sudo apt-get install postgresql php5-pgsql pgadmin3
-
-#configura senha do usuário postgres:
-
-echo "ALTER USER postgres WITH PASSWORD 'cophp';" | sudo su postgres -c "psql"
+echo "ALTER USER postgres WITH PASSWORD 'postgres';" | sudo su postgres -c "psql"
