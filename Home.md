@@ -6,9 +6,18 @@
 
 $ sudo apt-get install php5 php5-pgsql pgadmin3
 
-
 $ php -S localhost:8080
 
 ### Banco de dados:
 
-echo "ALTER USER postgres WITH PASSWORD 'postgres';" | sudo su postgres -c "psql"
+$ sudo su postgres
+
+$ createdb cobalto-desenv
+
+$ psql
+
+> ALTER USER postgres WITH PASSWORD 'postgres';
+
+> \q
+
+Após mudar a senha do banco precisamos importar a base de dados na pasta _documentacao/dump/postgres.sql:
