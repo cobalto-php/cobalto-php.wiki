@@ -4,20 +4,21 @@
 
 ### Servidor Web:
 
-$ sudo apt-get install php5 php5-pgsql pgadmin3
+/cobalto-php$ sudo apt-get install php5 php5-pgsql pgadmin3
 
-$ php -S localhost:8080
+/cobalto-php$ php -S localhost:8080
 
 ### Banco de dados:
 
-$ sudo su postgres
+/cobalto-php$ sudo su postgres
 
-$ createdb cobalto-desenv
+/cobalto-php$ createdb cobalto-desenv
 
-$ psql
+/cobalto-php$ psql
 
 > ALTER USER postgres WITH PASSWORD 'postgres';
 
 > \q
 
-Após mudar a senha do banco precisamos importar a base de dados na pasta _documentacao/dump/postgres.sql:
+/cobalto-php$ psql -e cobalto-desenv < _documentacao/dump/postgres.sql
+
